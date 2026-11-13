@@ -572,9 +572,6 @@ Potential improvements include:
 
 ---
 
-## License
-
-Specify the repository license here.
 
 ---
 
